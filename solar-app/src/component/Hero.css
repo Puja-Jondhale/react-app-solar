@@ -1,104 +1,112 @@
-*{
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-}
-
-body{
-  overflow-x:hidden;
-}
-
 .hero{
-  width:100vw;
   height:100vh;
   background-image:url("/solar-1.jpg");
   background-size:cover;
   background-position:center;
-  background-repeat:no-repeat;
   display:flex;
   align-items:center;
   justify-content:center;
-}
-
-.overlay{
   text-align:center;
-  color:#f5d3a2;
-  background:rgba(0,0,0,0.4);
-  padding:40px;
-  border-radius:10px;
-  overflow:hidden; /* hide overflowing text during animation */
+  position:relative;
 }
 
-/* Animation wrapper */
-.text-animation {
-  display: inline-block;
-  animation: moveUp 3s ease-out forwards;
+/* Dark overlay */
+
+.hero::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.45);
 }
 
-/* Keyframes: move from bottom to top */
-@keyframes moveUp {
-  0% {
-    transform: translateY(50px);
-    opacity: 0;
-  }
-  50% {
-    transform: translateY(10px);
-    opacity: 0.7;
-  }
-  100% {
-    transform: translateY(0);
-    opacity: 1;
-  }
+/* Content */
+
+.hero-content{
+  position:relative;
+  max-width:700px;
+  color:#f1d7b5;
 }
 
-.quote{
-  background-color: black;
-  color: white;
+/* Tag */
 
-  border: none;
-  padding: 10px 24px;
-  border-radius: 25px;
-
-  cursor: pointer;
-  margin-top: 15px;
-  font-weight: 500;
-
-  display: inline-block;   /* important */
-  white-space: nowrap;     /* keeps text in one line */
+.tag{
+  font-size:12px;
+  background:rgba(255,255,255,0.1);
+  display:inline-block;
+  padding:6px 12px;
+  border-radius:20px;
+  margin-bottom:15px;
 }
 
-.quote{
-  width: fit-content;
+/* Title */
+
+.title{
+  font-size:64px;
+  font-weight:600;
+  line-height:1.1;
+  margin-bottom:15px;
 }
 
-.quote{
-  background:black;
-  color:white;
+/* Subtitle */
+
+.subtitle{
+  font-size:14px;
+  color:#ddd;
+  margin-bottom:25px;
+}
+
+/* Button */
+
+.quote-btn{
+  background:#f3efef;
+  color:#111;
   border:none;
-  padding:12px 28px;
+  padding:10px 22px;
   border-radius:30px;
-  font-weight:500;
+  font-size:11px;
+  font-weight:400;
   cursor:pointer;
-  white-space:nowrap;
-  width:fit-content;
-}
-
-.quote:hover{
-  background:#333;
-  transform:translateY(-2px);
   transition:0.3s;
 }
 
-/* Responsive font sizes */
-@media(max-width:900px){
-  .overlay h1{
-    font-size:28px;
+.quote-btn:hover{
+  background:#ffd700;
+}
+
+/* ---------------- */
+/* ANIMATION */
+/* ---------------- */
+
+.animate{
+  opacity:0;
+  transform:translateY(40px);
+  animation:fadeUp 1s ease forwards;
+}
+
+.delay1{
+  animation-delay:0.3s;
+}
+
+.delay2{
+  animation-delay:0.6s;
+}
+
+.delay3{
+  animation-delay:0.9s;
+}
+
+.delay4{
+  animation-delay:1.2s;
+}
+
+@keyframes fadeUp{
+  from{
+    opacity:0;
+    transform:translateY(40px);
   }
-  .overlay p{
-    font-size:14px;
-  }
-  .quote{
-    padding:6px 14px;
-    font-size:14px;
+
+  to{
+    opacity:1;
+    transform:translateY(0);
   }
 }

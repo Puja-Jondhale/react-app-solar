@@ -1,110 +1,105 @@
-/* SECTION BACKGROUND */
-
-.solar-solutions{
-  background-image: url("/Pawan-Urja.jpg");
-  background-size: cover;
-  background-position: center;
-  padding: 100px 0;
+body{
+  font-family:'Inter', sans-serif;
+  margin:0;
 }
 
-/* OVERLAY */
+/* Background section */
 
-.solutions-overlay{
-  width: 90%;
-  margin: auto;
-  text-align: center;
+.solutions-section{
+  background-image:url("/Pawan-Urja.jpg");
+  background-size:cover;
+  background-position:center;
+  padding:120px 0;
+  display:flex;
+  justify-content:center;
 }
 
-/* HEADER */
+/* overlay */
 
-.solar-header h1{
-  color: white;
-  font-size: 40px;
-}
-
-.solar-header p{
-  color: white;
-  margin-top: 10px;
-}
-
-/* CARDS GRID */
-
-.solar-cards{
-  display: grid;
-  grid-template-columns: repeat(4,1fr);
-  gap: 25px;
-  margin-top: 60px;
-}
-
-/* CARD DESIGN */
-
-.solar-card{
-  background: #f5f1ea;
-  padding: 35px;
-  height: 230px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  text-align: left;
-
-  /* animation */
-  transform: translateX(120px);
-  opacity: 0;
-  animation: slideLeft 1s ease forwards;
-}
-
-/* ANIMATION */
-
-.solar-card:nth-child(1){ animation-delay: 0.2s; }
-.solar-card:nth-child(2){ animation-delay: 0.4s; }
-.solar-card:nth-child(3){ animation-delay: 0.6s; }
-.solar-card:nth-child(4){ animation-delay: 0.8s; }
-
-@keyframes slideLeft{
-  to{
-    transform: translateX(0);
-    opacity: 1;
-  }
-}
-
-/* HOVER EFFECT */
-
-.solar-card:hover{
-  background:black;
-  color:white;
-  transition:0.4s;
-}
-
-.solar-card:hover h3,
-.solar-card:hover p{
+.overlay{
+  width:1200px;
+  text-align:center;
   color:white;
 }
 
-/* CARD TEXT */
+/* title */
 
-.solar-card h3{
-  font-size: 18px;
-  margin-bottom: 15px;
-  color: black;
+.title{
+  font-size:50px;
+  font-weight:500;
+  margin-bottom:10px;
 }
 
-.solar-card p{
-  font-size: 14px;
-  color: #555;
+.subtitle{
+  font-size:15px;
+  opacity:0.9;
+  margin-bottom:70px;
 }
 
-/* BUTTON */
+/* grid */
 
-.solar-card button{
-  margin-top: 15px;
-  padding: 8px 14px;
-  border: 1px solid #999;
-  color: black;
-  background: transparent;
-  cursor: pointer;
+.solutions-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:25px;
 }
 
-.solar-card:hover button{
-  border:1px solid white;
+/* box */
+
+.solution-box{
+  background:#f5f2ed;
+  color:#222;
+  padding:40px 30px;
+  text-align:left;
+  transition:0.4s ease;
+  cursor:pointer;
+
+  /* important */
+  display:flex;
+  flex-direction:column;
+}
+
+/* hover effect */
+
+.solution-box:hover{
+  background:rgb(12,12,12);
   color:white;
+  transform:translateX(-15px);
+}
+
+/* title */
+
+.solution-box h3{
+  font-size:22px;
+  margin-bottom:20px;
+  font-weight:500;
+}
+
+/* text */
+
+.solution-box p{
+  font-size:14px;
+  line-height:1.6;
+  margin-bottom:30px;
+
+  /* pushes button to bottom */
+  flex-grow:1;
+}
+
+/* button */
+
+.solution-box button{
+  padding:10px 18px;
+  border:1px solid #888;
+  background:transparent;
+  cursor:pointer;
+  font-size:13px;
+  align-self:flex-start;
+}
+
+/* button hover */
+
+.solution-box:hover button{
+  border:1px solid rgb(248,246,246);
+  color:rgb(249,247,247);
 }

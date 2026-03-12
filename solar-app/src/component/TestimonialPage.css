@@ -1,38 +1,69 @@
 .testimonial-section{
   padding:80px;
   background:#f4f0ea;
-  text-align:center;
+}
+
+.header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:50px;
 }
 
 .title{
   font-size:40px;
-  margin-bottom:50px;
 }
 
-.testimonial-container{
+/* ARROWS */
+
+.arrows{
   display:flex;
-  gap:30px;
-  justify-content:center;
-  flex-wrap:wrap;
+  gap:10px;
 }
+
+.arrow{
+  width:40px;
+  height:40px;
+  border:none;
+  background:#ddd;
+  cursor:pointer;
+  font-size:20px;
+  border-radius:5px;
+  transition:0.3s;
+  font-weight: bold;
+}
+
+.arrow:hover{
+  background:#f3efef;
+  color:rgb(8, 1, 1);
+}
+
+/* GRID */
+
+.testimonial-container{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:30px;
+}
+
+/* CARD */
 
 .card{
   background:#e8e3db;
   padding:40px 30px 30px;
-  width:250px;
   border-radius:8px;
   position:relative;
   text-align:left;
   transition:0.3s;
 }
 
-/* MOUSE HOVER CHANGE COLOR */
-
 .card:hover{
   background:#1e1e1e;
   color:white;
   transform:translateY(-6px);
 }
+
+/* AVATAR */
 
 .avatar{
   width:50px;
@@ -44,18 +75,26 @@
   border:3px solid white;
 }
 
+/* QUOTE */
+
 .quote{
   font-size:40px;
 }
+
+/* TEXT */
 
 .text{
   font-size:14px;
   margin-bottom:20px;
 }
 
+/* NAME */
+
 .card h4{
   margin:0;
 }
+
+/* ROLE */
 
 .card span{
   font-size:12px;

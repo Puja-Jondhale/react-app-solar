@@ -1,27 +1,28 @@
-import React from "react";
 import "./Hero.css";
 
-function Hero() {
+export default function Hero() {
   return (
     <section className="hero">
-      <div className="overlay">
-        <div className="text-animation">
-          <p className="tag">Utility prices have steadily increased</p>
+      <div className="hero-content">
 
-          <h1>
-            Energy Saving <br /> Renewable Solar
-          </h1>
+        <p className="tag animate delay1">
+          Utility prices have steadily increased
+        </p>
 
-          <p className="desc">
-            We have become a preferred partner to leading biofuel refiners,
-            major oil companies, blenders, retailers, and other commodity companies.
-          </p>
+        <h1 className="title animate delay2">
+          Energy Saving <br /> Renewable Solar
+        </h1>
 
-          <button className="quote">Get a Free Quote</button>
-        </div>
+        <p className="subtitle animate delay3">
+          We have become a preferred partner to leading biofuel refiners,
+          major oil companies, blenders, retailers, and other commodity companies.
+        </p>
+
+        <button className="quote-btn animate delay4">
+          Get a Free Quote
+        </button>
+
       </div>
     </section>
   );
 }
-
-export default Hero;
